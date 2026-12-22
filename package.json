@@ -1,0 +1,8 @@
+{
+  "name": "western-trout-intelligence",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Multi-source western trout fishing intelligence platform",
+  "engines": {"node": ">=18"},
+  "scripts": {"check": "node --check api/streams.js && node --check api/intelligence.js && node --check api/reports.js && node --check api/sources.js"}
+}
