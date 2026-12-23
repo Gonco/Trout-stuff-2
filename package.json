@@ -4,5 +4,8 @@
   "private": true,
   "description": "Multi-source western trout fishing intelligence platform",
   "engines": {"node": ">=18"},
-  "scripts": {"check": "node --check api/streams.js && node --check api/intelligence.js && node --check api/reports.js && node --check api/sources.js"}
+  "scripts": {
+    "dev": "node scripts/dev-server.js",
+    "check": "node --check api/streams.js && node --check api/intelligence.js && node --check api/reports.js && node --check api/sources.js && node --check api/_conditions.js"
+  }
 }
